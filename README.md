@@ -399,14 +399,23 @@ AimEye/
 
 | Team Member | GitHub |
 |-------------|--------|-----------------------------------------|
+
 | Mohamed Balegh | Team Leader | [@Mohamed-Bailgh](https://github.com/Mohamed-Bailgh) |
+
 | Ahmed Elaraqy | [@Ahmed50Ai](https://github.com/Ahmed50Ai) |
+
 | Mohamed Hamdy | [@MohamedHamdyAI](https://github.com/MohamedHamdyAI) |
+
 | Mohamed Salah | [@mohamed-salah-AI](https://github.com/mohamed-salah-AI) |
+
 | Ebrahim Elgammal | [@ebrahimelgammal3-rgb](https://github.com/ebrahimelgammal3-rgb) |
+
 | Mohamed Mamdouh | [@7zktz54syd-eng](https://github.com/7zktz54syd-eng) |
+
 | Mohamed Elkarta | [@Mohammed-Elkarta-999](https://github.com/Mohammed-Elkarta-999) |
+
 | Karim El-Lakany | [@karim-el-lakany](https://github.com/karim-el-lakany) |
+
 | Mohamed Ahmed Ramadan | GitHub profile not provided |
 
 ## Credits
