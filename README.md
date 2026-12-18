@@ -18,6 +18,7 @@ AimEye is an autonomous balloon detection and tracking system built using a Rasp
 - [Hardware Components](#hardware-components)
 - [3D-Printed Mechanical Structure](#3d-printed-mechanical-structure)
 - [Wiring and Power](#wiring-and-power)
+- [Wiring Diagrams](#wiring-diagrams)
 - [Software and AI Model](#software-and-ai-model)
 - [How It Works](#how-it-works)
 - [Installation and Setup](#installation-and-setup)
@@ -138,6 +139,19 @@ The laser is controlled through a transistor/MOSFET switching circuit.
 - Never connect or disconnect a stepper motor while its driver is powered.
 - Ensure adequate cooling for the A4988 drivers.
 - Use suitable battery protection and a fuse.
+
+## Wiring Diagrams
+
+The wiring diagrams are published as browser-rendered HTML pages:
+
+| Language | Live diagram | Source HTML |
+|---|---|---|
+| English | [View the English wiring diagram](https://mohamed-bailgh.github.io/AimEye/AimEye_Wiring_Diagram_EN.html) | [AimEye_Wiring_Diagram_EN.html](hardware/wiring-diagrams/AimEye_Wiring_Diagram_EN.html) |
+| Arabic | [View the Arabic wiring diagram](https://mohamed-bailgh.github.io/AimEye/AimEye_Wiring_Diagram_AR.html) | [AimEye_Wiring_Diagram_AR.html](hardware/wiring-diagrams/AimEye_Wiring_Diagram_AR.html) |
+
+Open the [wiring diagrams landing page](https://mohamed-bailgh.github.io/AimEye/). To publish with the included workflow, GitHub Pages must use **GitHub Actions** as its build and deployment source in repository **Settings > Pages**.
+
+**Missing illustrations:** The original English and Arabic HTML reference `raspberry-pi-3bplus.svg`, `arduino-uno-r3.svg`, and `a4988.svg` under `hardware/wiring-diagrams/assets/`, but those assets are not included. The pages' embedded diagrams and text remain available, while these three component-image slots will be missing. No substitute artwork is included.
 
 ## Software and AI Model
 
