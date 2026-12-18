@@ -16,6 +16,7 @@ AimEye is an autonomous balloon detection and tracking system built using a Rasp
 - [Features](#features)
 - [System Architecture](#system-architecture)
 - [Hardware Components](#hardware-components)
+- [3D-Printed Mechanical Structure](#3d-printed-mechanical-structure)
 - [Wiring and Power](#wiring-and-power)
 - [Software and AI Model](#software-and-ai-model)
 - [How It Works](#how-it-works)
@@ -92,6 +93,10 @@ flowchart TD
 | Lithium Battery Pack | 1 | 12V motor supply |
 | Power Bank | 1 | Raspberry Pi power supply |
 | Breadboard and Jumper Wires | As required | Electrical connections |
+
+## 3D-Printed Mechanical Structure
+
+The supplied mechanical STL files, measured dimensions, and mesh notes are documented in the [3D models README](3d-models/README.md).
 
 ## Wiring and Power
 
